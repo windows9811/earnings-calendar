@@ -1239,7 +1239,7 @@
   "checkedAt": "2026-10-09T08:12:51+00:00",
   "label": "Bank of America",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-14",
+  "lastTimeDate": "2027-01-15",
   "logo": "BAC.svg",
   "logoSource": "wikidata",
   "website": "https://www.bankofamerica.com"
@@ -10089,6 +10089,13 @@
   "logoSource": "wikidata",
   "website": "https://www.synopsys.com"
  },
+ "SNX": {
+  "checkedAt": "2026-11-29T03:05:03+00:00",
+  "label": "TD SYNNEX",
+  "logo": "SNX.svg",
+  "logoSource": "wikidata",
+  "website": "https://www.tdsynnex.com"
+ },
  "SNY": {
   "checkedAt": "2026-10-09T08:17:12+00:00",
   "label": "Sanofi",
@@ -11422,7 +11429,7 @@
   "checkedAt": "2026-10-09T08:12:54+00:00",
   "label": "U.S. Bancorp",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-15",
+  "lastTimeDate": "2027-01-15",
   "logo": "USB.svg",
   "logoSource": "wikidata",
   "website": "https://www.usbank.com"
