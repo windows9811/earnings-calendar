@@ -63,7 +63,7 @@
     "eps": "$3.64",
     "fq": "Nov/2026",
     "lastYearEps": "$2.30",
-    "marketCap": 26623019000,
+    "marketCap": 26367643600,
     "name": "Jabil Inc.",
     "symbol": "JBL",
     "time": "tbd"
@@ -72,7 +72,7 @@
     "eps": "$0.97",
     "fq": "Oct/2026",
     "lastYearEps": "$0.91",
-    "marketCap": 10054197200,
+    "marketCap": 10057036800,
     "name": "Toro Company (The)",
     "symbol": "TTC",
     "time": "bmo"
@@ -81,27 +81,9 @@
     "eps": "$1.24",
     "fq": "Oct/2026",
     "lastYearEps": "$0.88",
-    "marketCap": 3187461630,
+    "marketCap": 3181014020,
     "name": "ABM Industries Incorporated",
     "symbol": "ABM",
-    "time": "tbd"
-   },
-   {
-    "eps": "$0.99",
-    "fq": "Nov/2026",
-    "lastYearEps": "$0.38",
-    "marketCap": 2035372930,
-    "name": "Worthington Steel, Inc.",
-    "symbol": "WS",
-    "time": "tbd"
-   },
-   {
-    "eps": "$0.34",
-    "fq": "Nov/2026",
-    "lastYearEps": "$0.36",
-    "marketCap": 2013235070,
-    "name": "Enerpac Tool Group Corp.",
-    "symbol": "EPAC",
     "time": "tbd"
    }
   ],
@@ -116,7 +98,7 @@
     "time": "amc"
    },
    {
-    "eps": "$3.91",
+    "eps": "$3.90",
     "fq": "Nov/2026",
     "lastYearEps": "$3.94",
     "marketCap": 152241439000,
@@ -188,7 +170,7 @@
     "time": "bmo"
    },
    {
-    "eps": "$0.43",
+    "eps": "$0.41",
     "fq": "Nov/2026",
     "lastYearEps": "$0.51",
     "marketCap": 7152498200,
@@ -220,7 +202,7 @@
     "eps": "$1.29",
     "fq": "Nov/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 40692130000,
+    "marketCap": 41300853000,
     "name": "Paychex, Inc.",
     "symbol": "PAYX",
     "time": "tbd"
@@ -229,7 +211,7 @@
     "eps": "$0.22",
     "fq": "Nov/2026",
     "lastYearEps": "$0.34",
-    "marketCap": 40176951000,
+    "marketCap": 39262618000,
     "name": "Carnival Corporation Ltd.",
     "symbol": "CCL",
     "time": "tbd"
@@ -238,7 +220,7 @@
     "eps": "$2.28",
     "fq": "Nov/2026",
     "lastYearEps": "$2.08",
-    "marketCap": 27523221500,
+    "marketCap": 27696330800,
     "name": "Darden Restaurants, Inc.",
     "symbol": "DRI",
     "time": "bmo"
@@ -247,7 +229,7 @@
     "eps": "$0.87",
     "fq": "Nov/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 7033691600,
+    "marketCap": 7214184400,
     "name": "Lamb Weston Holdings, Inc.",
     "symbol": "LW",
     "time": "tbd"
@@ -256,13 +238,13 @@
     "eps": "$0.34",
     "fq": "Nov/2026",
     "lastYearEps": "$0.45",
-    "marketCap": 6865177600,
+    "marketCap": 7075238900,
     "name": "ConAgra Brands, Inc.",
     "symbol": "CAG",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-02T17:28:37+00:00",
+ "updatedAt": "2026-12-03T13:42:05+00:00",
  "week": "2026-12-14"
 }

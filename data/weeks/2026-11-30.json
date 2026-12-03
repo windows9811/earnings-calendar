@@ -5,7 +5,7 @@
     "eps": "($0.38)",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 20906651600,
+    "marketCap": 21147125800,
     "name": "Rubrik, Inc.",
     "symbol": "RBRK",
     "time": "tbd"
@@ -14,7 +14,7 @@
     "eps": "$0.33",
     "fq": "Sep/2026",
     "lastYearEps": "",
-    "marketCap": 2241469180,
+    "marketCap": 2439863040,
     "name": "Chagee Holdings Limited",
     "symbol": "CHA",
     "time": "tbd"
@@ -25,7 +25,7 @@
     "eps": "$0.79",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 134753223000,
+    "marketCap": 135171351000,
     "name": "Marvell Technology, Inc.",
     "symbol": "MRVL",
     "time": "tbd"
@@ -34,7 +34,7 @@
     "eps": "$0.43",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 36062061000,
+    "marketCap": 36771836000,
     "name": "Okta, Inc.",
     "symbol": "OKTA",
     "time": "tbd"
@@ -43,7 +43,7 @@
     "eps": "$2.14",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 35304354000,
+    "marketCap": 32747204600,
     "name": "NetApp, Inc.",
     "symbol": "NTAP",
     "time": "tbd"
@@ -52,34 +52,34 @@
     "eps": "$0.40",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 28004407300,
+    "marketCap": 27476371500,
     "name": "Copart, Inc.",
     "symbol": "CPRT",
-    "time": "tbd"
-   },
-   {
-    "eps": "$0.08",
-    "fq": "Oct/2026",
-    "lastYearEps": "",
-    "marketCap": 27066931200,
-    "name": "MongoDB, Inc.",
-    "symbol": "MDB",
     "time": "tbd"
    },
    {
     "eps": "$1.07",
     "fq": "Sep/2026",
     "lastYearEps": "",
-    "marketCap": 26013122600,
+    "marketCap": 26202034200,
     "name": "Trip.com Group Limited",
     "symbol": "TCOM",
+    "time": "tbd"
+   },
+   {
+    "eps": "$0.08",
+    "fq": "Oct/2026",
+    "lastYearEps": "",
+    "marketCap": 21808265200,
+    "name": "MongoDB, Inc.",
+    "symbol": "MDB",
     "time": "tbd"
    },
    {
     "eps": "$1.03",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 21994133500,
+    "marketCap": 21242325000,
     "name": "Credo Technology Group Holding Ltd",
     "symbol": "CRDO",
     "time": "tbd"
@@ -88,7 +88,7 @@
     "eps": "($0.09)",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 7925162000,
+    "marketCap": 8948085800,
     "name": "GitLab Inc.",
     "symbol": "GTLB",
     "time": "tbd"
@@ -97,43 +97,34 @@
     "eps": "$0.96",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 7797571100,
+    "marketCap": 8126962200,
     "name": "HealthEquity, Inc.",
     "symbol": "HQY",
-    "time": "tbd"
-   },
-   {
-    "eps": "($0.03)",
-    "fq": "Sep/2026",
-    "lastYearEps": "",
-    "marketCap": 6715187700,
-    "name": "NIO Inc.",
-    "symbol": "NIO",
     "time": "tbd"
    },
    {
     "eps": "$0.09",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 6265959400,
+    "marketCap": 6796926500,
     "name": "Box, Inc.",
     "symbol": "BOX",
     "time": "tbd"
    },
    {
-    "eps": "($0.17)",
-    "fq": "Oct/2026",
+    "eps": "($0.03)",
+    "fq": "Sep/2026",
     "lastYearEps": "",
-    "marketCap": 2204982270,
-    "name": "Asana, Inc.",
-    "symbol": "ASAN",
+    "marketCap": 6314281000,
+    "name": "NIO Inc.",
+    "symbol": "NIO",
     "time": "tbd"
    },
    {
     "eps": "$0.16",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 2134813310,
+    "marketCap": 2163595520,
     "name": "nCino, Inc.",
     "symbol": "NCNO",
     "time": "tbd"
@@ -142,9 +133,18 @@
     "eps": "$0.17",
     "fq": "Sep/2026",
     "lastYearEps": "",
-    "marketCap": 2085486460,
+    "marketCap": 2158323710,
     "name": "Vestis Corporation",
     "symbol": "VSTS",
+    "time": "tbd"
+   },
+   {
+    "eps": "($0.17)",
+    "fq": "Oct/2026",
+    "lastYearEps": "",
+    "marketCap": 2094663550,
+    "name": "Asana, Inc.",
+    "symbol": "ASAN",
     "time": "tbd"
    }
   ],
@@ -152,116 +152,116 @@
    {
     "eps": "$2.41",
     "fq": "Oct/2026",
-    "lastYearEps": "$2.66",
-    "marketCap": 160065274000,
+    "lastYearEps": "",
+    "marketCap": 158320509000,
     "name": "Salesforce, Inc.",
     "symbol": "CRM",
-    "time": "amc"
+    "time": "tbd"
    },
    {
     "eps": "$2.66",
     "fq": "Oct/2026",
-    "lastYearEps": "$2.36",
-    "marketCap": 108524773000,
+    "lastYearEps": "",
+    "marketCap": 113263477000,
     "name": "Bank Of Montreal",
     "symbol": "BMO",
-    "time": "bmo"
+    "time": "tbd"
    },
    {
     "eps": "($0.32)",
     "fq": "Oct/2026",
-    "lastYearEps": "($0.84)",
-    "marketCap": 105741214000,
+    "lastYearEps": "",
+    "marketCap": 105399001000,
     "name": "Snowflake Inc.",
     "symbol": "SNOW",
-    "time": "amc"
+    "time": "tbd"
    },
    {
     "eps": "$1.54",
     "fq": "Oct/2026",
-    "lastYearEps": "$1.39",
-    "marketCap": 103306600000,
+    "lastYearEps": "",
+    "marketCap": 103153164000,
     "name": "Bank of Nova Scotia (The)",
     "symbol": "BNS",
-    "time": "bmo"
-   },
-   {
-    "eps": "$1.18",
-    "fq": "Oct/2026",
-    "lastYearEps": "$0.68",
-    "marketCap": 11739722800,
-    "name": "Five Below, Inc.",
-    "symbol": "FIVE",
-    "time": "amc"
+    "time": "tbd"
    },
    {
     "eps": "($0.21)",
     "fq": "Oct/2026",
-    "lastYearEps": "($0.10)",
-    "marketCap": 11313795100,
+    "lastYearEps": "",
+    "marketCap": 11571205100,
     "name": "Netskope, Inc.",
     "symbol": "NTSK",
-    "time": "amc"
+    "time": "tbd"
+   },
+   {
+    "eps": "$1.18",
+    "fq": "Oct/2026",
+    "lastYearEps": "",
+    "marketCap": 11410499600,
+    "name": "Five Below, Inc.",
+    "symbol": "FIVE",
+    "time": "tbd"
    },
    {
     "eps": "$0.97",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.94",
-    "marketCap": 9911475200,
+    "lastYearEps": "",
+    "marketCap": 10532753400,
     "name": "Donaldson Company, Inc.",
     "symbol": "DCI",
-    "time": "bmo"
+    "time": "tbd"
    },
    {
     "eps": "$0.61",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.50",
-    "marketCap": 7942339100,
+    "lastYearEps": "",
+    "marketCap": 8139982300,
     "name": "The Descartes Systems Group Inc.",
     "symbol": "DSGX",
-    "time": "amc"
+    "time": "tbd"
    },
    {
     "eps": "",
     "fq": "Sep/2026",
-    "lastYearEps": "($0.41)",
-    "marketCap": 6503909900,
+    "lastYearEps": "",
+    "marketCap": 6667677700,
     "name": "VinFast Auto Ltd.",
     "symbol": "VFS",
-    "time": "bmo"
+    "time": "tbd"
    },
    {
     "eps": "($0.16)",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.09",
-    "marketCap": 6471957500,
+    "lastYearEps": "",
+    "marketCap": 5476874200,
     "name": "Macy's Inc",
     "symbol": "M",
-    "time": "bmo"
+    "time": "tbd"
    },
    {
     "eps": "$0.84",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.63",
-    "marketCap": 4137112830,
+    "lastYearEps": "",
+    "marketCap": 4053964290,
     "name": "Signet Jewelers Limited",
     "symbol": "SIG",
-    "time": "bmo"
+    "time": "tbd"
    },
    {
     "eps": "$0.49",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.53",
-    "marketCap": 3696667650,
+    "lastYearEps": "",
+    "marketCap": 3520715780,
     "name": "American Eagle Outfitters, Inc.",
     "symbol": "AEO",
-    "time": "amc"
+    "time": "tbd"
    },
    {
     "eps": "",
     "fq": "Sep/2026",
-    "lastYearEps": "$0.45",
-    "marketCap": 3183823100,
+    "lastYearEps": "",
+    "marketCap": 3214566910,
     "name": "Kenon Holdings Ltd.",
     "symbol": "KEN",
     "time": "tbd"
@@ -305,7 +305,7 @@
     "time": "amc"
    },
    {
-    "eps": "$1.17",
+    "eps": "$1.16",
     "fq": "Oct/2026",
     "lastYearEps": "$1.05",
     "marketCap": 39161938000,
@@ -314,7 +314,7 @@
     "time": "bmo"
    },
    {
-    "eps": "$1.40",
+    "eps": "$1.41",
     "fq": "Oct/2026",
     "lastYearEps": "$1.28",
     "marketCap": 29657516000,
@@ -479,6 +479,6 @@
    }
   ]
  },
- "updatedAt": "2026-12-02T17:28:08+00:00",
+ "updatedAt": "2026-12-03T13:41:37+00:00",
  "week": "2026-11-30"
 }
