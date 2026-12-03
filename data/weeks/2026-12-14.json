@@ -5,7 +5,7 @@
     "eps": "$1.56",
     "fq": "Nov/2026",
     "lastYearEps": "$1.95",
-    "marketCap": 330282697000,
+    "marketCap": 324114252000,
     "name": "Oracle Corporation",
     "symbol": "ORCL",
     "time": "amc"
@@ -14,7 +14,7 @@
     "eps": "($1.27)",
     "fq": "Sep/2026",
     "lastYearEps": "($2.45)",
-    "marketCap": 7393886700,
+    "marketCap": 7523894800,
     "name": "Abivax SA",
     "symbol": "ABVX",
     "time": "amc"
@@ -25,7 +25,7 @@
     "eps": "$1.44",
     "fq": "Nov/2026",
     "lastYearEps": "$2.03",
-    "marketCap": 19093872600,
+    "marketCap": 18915448800,
     "name": "Lennar Corporation",
     "symbol": "LEN",
     "time": "tbd"
@@ -34,7 +34,7 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$2.03",
-    "marketCap": 19093872600,
+    "marketCap": 18915448800,
     "name": "Lennar Corporation",
     "symbol": "LEN.B",
     "time": "tbd"
@@ -43,7 +43,7 @@
     "eps": "$3.46",
     "fq": "Oct/2026",
     "lastYearEps": "$3.03",
-    "marketCap": 18658730000,
+    "marketCap": 18585206800,
     "name": "Nordson Corporation",
     "symbol": "NDSN",
     "time": "amc"
@@ -52,7 +52,7 @@
     "eps": "$0.70",
     "fq": "Nov/2026",
     "lastYearEps": "$0.65",
-    "marketCap": 2886618880,
+    "marketCap": 2856078080,
     "name": "Worthington Enterprises, Inc.",
     "symbol": "WOR",
     "time": "amc"
@@ -92,7 +92,7 @@
     "eps": "$37.95",
     "fq": "Nov/2026",
     "lastYearEps": "$4.61",
-    "marketCap": 828696490000,
+    "marketCap": 815024180000,
     "name": "Micron Technology, Inc.",
     "symbol": "MU",
     "time": "amc"
@@ -101,7 +101,7 @@
     "eps": "$3.90",
     "fq": "Nov/2026",
     "lastYearEps": "$3.94",
-    "marketCap": 152241439000,
+    "marketCap": 157437411000,
     "name": "Accenture plc",
     "symbol": "ACN",
     "time": "bmo"
@@ -110,7 +110,7 @@
     "eps": "$1.36",
     "fq": "Nov/2026",
     "lastYearEps": "$1.21",
-    "marketCap": 89004384000,
+    "marketCap": 88805843000,
     "name": "Cintas Corporation",
     "symbol": "CTAS",
     "time": "tbd"
@@ -119,7 +119,7 @@
     "eps": "$0.34",
     "fq": "Nov/2026",
     "lastYearEps": "$0.53",
-    "marketCap": 52520522000,
+    "marketCap": 52669051000,
     "name": "Nike, Inc.",
     "symbol": "NKE",
     "time": "amc"
@@ -128,7 +128,7 @@
     "eps": "$1.62",
     "fq": "Oct/2026",
     "lastYearEps": "$1.33",
-    "marketCap": 48164594000,
+    "marketCap": 49764815000,
     "name": "Heico Corporation",
     "symbol": "HEI",
     "time": "tbd"
@@ -137,7 +137,7 @@
     "eps": "",
     "fq": "Oct/2026",
     "lastYearEps": "$1.33",
-    "marketCap": 48164594000,
+    "marketCap": 49764815000,
     "name": "Heico Corporation",
     "symbol": "HEI.A",
     "time": "tbd"
@@ -146,7 +146,7 @@
     "eps": "$0.96",
     "fq": "Nov/2026",
     "lastYearEps": "$1.10",
-    "marketCap": 17965488100,
+    "marketCap": 18034997200,
     "name": "General Mills, Inc.",
     "symbol": "GIS",
     "time": "bmo"
@@ -155,7 +155,7 @@
     "eps": "$1.17",
     "fq": "Sep/2026",
     "lastYearEps": "$2.11",
-    "marketCap": 12864960500,
+    "marketCap": 12646691800,
     "name": "Korea Electric Power Corporation",
     "symbol": "KEP",
     "time": "tbd"
@@ -164,7 +164,7 @@
     "eps": "$5.03",
     "fq": "Nov/2026",
     "lastYearEps": "$4.51",
-    "marketCap": 11384409100,
+    "marketCap": 11620716500,
     "name": "FactSet Research Systems Inc.",
     "symbol": "FDS",
     "time": "bmo"
@@ -173,7 +173,7 @@
     "eps": "$0.41",
     "fq": "Nov/2026",
     "lastYearEps": "$0.51",
-    "marketCap": 7152498200,
+    "marketCap": 7141142500,
     "name": "CarMax Inc",
     "symbol": "KMX",
     "time": "bmo"
@@ -182,7 +182,7 @@
     "eps": "$0.04",
     "fq": "Nov/2026",
     "lastYearEps": "$0.04",
-    "marketCap": 5885128200,
+    "marketCap": 6253010400,
     "name": "BlackBerry Limited",
     "symbol": "BB",
     "time": "bmo"
@@ -191,7 +191,7 @@
     "eps": "$1.21",
     "fq": "Nov/2026",
     "lastYearEps": "$1.92",
-    "marketCap": 2903851260,
+    "marketCap": 2873469700,
     "name": "KB Home",
     "symbol": "KBH",
     "time": "tbd"
@@ -245,6 +245,6 @@
    }
   ]
  },
- "updatedAt": "2026-12-03T13:42:05+00:00",
+ "updatedAt": "2026-12-03T21:35:02+00:00",
  "week": "2026-12-14"
 }

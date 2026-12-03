@@ -44,7 +44,7 @@
     "eps": "$1.88",
     "fq": "Dec/2026",
     "lastYearEps": "$1.76",
-    "marketCap": 244620788000,
+    "marketCap": 245731459000,
     "name": "Wells Fargo & Company",
     "symbol": "WFC",
     "time": "tbd"
@@ -53,7 +53,7 @@
     "eps": "$2.39",
     "fq": "Dec/2026",
     "lastYearEps": "$1.81",
-    "marketCap": 197117772000,
+    "marketCap": 197250187000,
     "name": "Citigroup Inc.",
     "symbol": "C",
     "time": "tbd"
@@ -62,7 +62,7 @@
     "eps": "$0.20",
     "fq": "Dec/2026",
     "lastYearEps": "$0.21",
-    "marketCap": 52286480000,
+    "marketCap": 52124226000,
     "name": "Infosys Limited",
     "symbol": "INFY",
     "time": "tbd"
@@ -71,7 +71,7 @@
     "eps": "$0.65",
     "fq": "Dec/2026",
     "lastYearEps": "$0.60",
-    "marketCap": 5639018000,
+    "marketCap": 5625104400,
     "name": "Home BancShares, Inc.",
     "symbol": "HOMB",
     "time": "tbd"
@@ -80,7 +80,7 @@
     "eps": "$0.82",
     "fq": "Dec/2026",
     "lastYearEps": "$0.71",
-    "marketCap": 4221649150,
+    "marketCap": 4184575230,
     "name": "United Community Banks, Inc.",
     "symbol": "UCB",
     "time": "tbd"
@@ -89,7 +89,7 @@
     "eps": "$1.38",
     "fq": "Nov/2026",
     "lastYearEps": "$1.28",
-    "marketCap": 2693070850,
+    "marketCap": 2659158530,
     "name": "H. B. Fuller Company",
     "symbol": "FUL",
     "time": "tbd"
@@ -156,7 +156,7 @@
     "eps": "$1.13",
     "fq": "Dec/2026",
     "lastYearEps": "$0.98",
-    "marketCap": 336040165000,
+    "marketCap": 334660141000,
     "name": "Bank of America Corporation",
     "symbol": "BAC",
     "time": "bmo"
@@ -165,7 +165,7 @@
     "eps": "$0.41",
     "fq": "Dec/2026",
     "lastYearEps": "$0.43",
-    "marketCap": 144954212000,
+    "marketCap": 146134385000,
     "name": "HDFC Bank Limited",
     "symbol": "HDB",
     "time": "tbd"
@@ -174,7 +174,7 @@
     "eps": "$0.43",
     "fq": "Dec/2026",
     "lastYearEps": "$0.35",
-    "marketCap": 130135048000,
+    "marketCap": 133679301000,
     "name": "ICICI Bank Limited",
     "symbol": "IBN",
     "time": "tbd"
@@ -183,7 +183,7 @@
     "eps": "$1.43",
     "fq": "Dec/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 90656588000,
+    "marketCap": 91139637000,
     "name": "U.S. Bancorp",
     "symbol": "USB",
     "time": "bmo"
@@ -192,7 +192,7 @@
     "eps": "$5.09",
     "fq": "Dec/2026",
     "lastYearEps": "$4.88",
-    "marketCap": 86565061000,
+    "marketCap": 87116579000,
     "name": "PNC Financial Services Group, Inc. (The)",
     "symbol": "PNC",
     "time": "tbd"
@@ -201,7 +201,7 @@
     "eps": "$3.66",
     "fq": "Dec/2026",
     "lastYearEps": "$2.97",
-    "marketCap": 45107818000,
+    "marketCap": 45273784000,
     "name": "State Street Corporation",
     "symbol": "STT",
     "time": "tbd"
@@ -210,7 +210,7 @@
     "eps": "$5",
     "fq": "Dec/2026",
     "lastYearEps": "$4.72",
-    "marketCap": 30093977600,
+    "marketCap": 30370807800,
     "name": "M&T Bank Corporation",
     "symbol": "MTB",
     "time": "tbd"
@@ -219,7 +219,7 @@
     "eps": "$0.70",
     "fq": "Dec/2026",
     "lastYearEps": "$0.57",
-    "marketCap": 22969808900,
+    "marketCap": 22995273700,
     "name": "Regions Financial Corporation",
     "symbol": "RF",
     "time": "tbd"
@@ -237,13 +237,13 @@
     "eps": "$2.57",
     "fq": "Dec/2026",
     "lastYearEps": "$2.48",
-    "marketCap": 7384013800,
+    "marketCap": 7341482500,
     "name": "BOK Financial Corporation",
     "symbol": "BOKF",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-03T13:42:51+00:00",
+ "updatedAt": "2026-12-03T21:35:49+00:00",
  "week": "2027-01-11"
 }
