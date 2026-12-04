@@ -91,6 +91,10 @@
   "lastTime": "bmo",
   "lastTimeDate": "2026-10-27"
  },
+ "ABM": {
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-16"
+ },
  "ABNB": {
   "checkedAt": "2026-10-09T08:20:39+00:00",
   "label": "Airbnb",
@@ -6046,6 +6050,8 @@
  "JBL": {
   "checkedAt": "2026-10-09T08:12:43+00:00",
   "label": "Jabil",
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-16",
   "logo": "JBL.svg",
   "logoSource": "wikidata",
   "website": "https://www.jabil.com"
@@ -6521,6 +6527,8 @@
  "LEN": {
   "checkedAt": "2026-10-31T22:48:20+00:00",
   "label": "Lennar Corporation",
+  "lastTime": "amc",
+  "lastTimeDate": "2026-12-16",
   "logo": "LEN.png",
   "logoSource": "wikidata",
   "website": "https://www.lennar.com"
@@ -6528,6 +6536,8 @@
  "LEN.B": {
   "checkedAt": "2026-10-31T22:48:20+00:00",
   "label": "",
+  "lastTime": "amc",
+  "lastTimeDate": "2026-12-16",
   "logo": "LEN-B.svg",
   "logoSource": "wikipedia",
   "website": "https://www.lennar.com"
@@ -11285,6 +11295,10 @@
  "UE": {
   "lastTime": "bmo",
   "lastTimeDate": "2026-10-28"
+ },
+ "UEC": {
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-10"
  },
  "UFPI": {
   "lastTime": "amc",
