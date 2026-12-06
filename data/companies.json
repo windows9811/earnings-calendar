@@ -1253,8 +1253,13 @@
   "website": "https://www.bankofamerica.com"
  },
  "BAH": {
+  "checkedAt": "2026-12-06T03:18:06+00:00",
+  "label": "Booz Allen Hamilton",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-23"
+  "lastTimeDate": "2026-10-23",
+  "logo": "BAH.svg",
+  "logoSource": "wikidata",
+  "website": "https://www.boozallen.com"
  },
  "BALL": {
   "checkedAt": "2026-10-09T08:18:38+00:00",
