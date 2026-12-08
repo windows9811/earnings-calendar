@@ -3,10 +3,19 @@
   "2027-01-04": [],
   "2027-01-05": [
    {
+    "eps": "$1.26",
+    "fq": "Nov/2026",
+    "lastYearEps": "$1.20",
+    "marketCap": 13685640200,
+    "name": "RPM International Inc.",
+    "symbol": "RPM",
+    "time": "bmo"
+   },
+   {
     "eps": "$1.39",
     "fq": "Nov/2026",
     "lastYearEps": "$1.18",
-    "marketCap": 4507780600,
+    "marketCap": 4335347700,
     "name": "AAR Corp.",
     "symbol": "AIR",
     "time": "tbd"
@@ -15,7 +24,7 @@
     "eps": "$0.88",
     "fq": "Nov/2026",
     "lastYearEps": "$0.36",
-    "marketCap": 2655008770,
+    "marketCap": 2467703550,
     "name": "Penguin Solutions, Inc.",
     "symbol": "PENG",
     "time": "tbd"
@@ -26,7 +35,7 @@
     "eps": "$2.74",
     "fq": "Nov/2026",
     "lastYearEps": "$3.06",
-    "marketCap": 24924629000,
+    "marketCap": 24772350000,
     "name": "Constellation Brands Inc",
     "symbol": "STZ",
     "time": "tbd"
@@ -35,7 +44,7 @@
     "eps": "$0.79",
     "fq": "Nov/2026",
     "lastYearEps": "$0.96",
-    "marketCap": 9816080400,
+    "marketCap": 9600190500,
     "name": "Jefferies Financial Group Inc.",
     "symbol": "JEF",
     "time": "tbd"
@@ -53,7 +62,7 @@
     "eps": "$1.28",
     "fq": "Nov/2026",
     "lastYearEps": "$0.99",
-    "marketCap": 6775047700,
+    "marketCap": 6568372200,
     "name": "MSC Industrial Direct Company, Inc.",
     "symbol": "MSM",
     "time": "tbd"
@@ -62,7 +71,7 @@
     "eps": "$0.61",
     "fq": "Nov/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 5833982000,
+    "marketCap": 5979831800,
     "name": "Albertsons Companies, Inc.",
     "symbol": "ACI",
     "time": "tbd"
@@ -71,7 +80,7 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$1.29",
-    "marketCap": 5387387900,
+    "marketCap": 5338366500,
     "name": "PriceSmart, Inc.",
     "symbol": "PSMT",
     "time": "amc"
@@ -80,7 +89,7 @@
     "eps": "($0.44)",
     "fq": "Nov/2026",
     "lastYearEps": "($0.11)",
-    "marketCap": 4381589500,
+    "marketCap": 3985462530,
     "name": "Applied Digital Corporation",
     "symbol": "APLD",
     "time": "tbd"
@@ -89,7 +98,7 @@
     "eps": "$1.82",
     "fq": "Nov/2026",
     "lastYearEps": "$1.52",
-    "marketCap": 3911804930,
+    "marketCap": 3810366720,
     "name": "AZZ Inc.",
     "symbol": "AZZ",
     "time": "tbd"
@@ -98,7 +107,7 @@
     "eps": "$2.28",
     "fq": "Nov/2026",
     "lastYearEps": "$1.98",
-    "marketCap": 3662741500,
+    "marketCap": 3576101890,
     "name": "Unifirst Corporation",
     "symbol": "UNF",
     "time": "tbd"
@@ -107,16 +116,16 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$2.13",
-    "marketCap": 3176321790,
+    "marketCap": 3136617730,
     "name": "Cal-Maine Foods, Inc.",
     "symbol": "CALM",
-    "time": "tbd"
+    "time": "bmo"
    },
    {
     "eps": "",
     "fq": "Sep/2026",
     "lastYearEps": "N/A",
-    "marketCap": 2633146110,
+    "marketCap": 2464545280,
     "name": "Regencell Bioscience Holdings Limited",
     "symbol": "RGC",
     "time": "tbd"
@@ -127,14 +136,23 @@
     "eps": "$4.75",
     "fq": "Nov/2026",
     "lastYearEps": "$4.39",
-    "marketCap": 9824465900,
+    "marketCap": 9584526300,
     "name": "Acuity Inc.",
     "symbol": "AYI",
+    "time": "bmo"
+   },
+   {
+    "eps": "$1.65",
+    "fq": "Nov/2026",
+    "lastYearEps": "$1.84",
+    "marketCap": 6599015400,
+    "name": "Commercial Metals Company",
+    "symbol": "CMC",
     "time": "bmo"
    }
   ],
   "2027-01-08": []
  },
- "updatedAt": "2026-12-08T07:45:21+00:00",
+ "updatedAt": "2026-12-08T22:32:59+00:00",
  "week": "2027-01-04"
 }

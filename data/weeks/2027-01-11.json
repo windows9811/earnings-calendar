@@ -3,10 +3,10 @@
   "2027-01-11": [],
   "2027-01-12": [
    {
-    "eps": "$2.37",
+    "eps": "$2.36",
     "fq": "Dec/2026",
     "lastYearEps": "$2.08",
-    "marketCap": 98337382000,
+    "marketCap": 96621494000,
     "name": "The Bank Of New York Mellon Corporation",
     "symbol": "BNY",
     "time": "tbd"
@@ -15,7 +15,7 @@
     "eps": "$1.42",
     "fq": "Dec/2026",
     "lastYearEps": "$1.55",
-    "marketCap": 54856733000,
+    "marketCap": 53034316000,
     "name": "Delta Air Lines, Inc.",
     "symbol": "DAL",
     "time": "tbd"
@@ -24,18 +24,27 @@
     "eps": "($3.92)",
     "fq": "Nov/2026",
     "lastYearEps": "$0.13",
-    "marketCap": 7686554100,
+    "marketCap": 7417180200,
     "name": "BitMine Immersion Technologies, Inc.",
     "symbol": "BMNR",
+    "time": "tbd"
+   },
+   {
+    "eps": "$2.57",
+    "fq": "Nov/2026",
+    "lastYearEps": "$2.72",
+    "marketCap": 2012813180,
+    "name": "Concentrix Corporation",
+    "symbol": "CNXC",
     "time": "tbd"
    }
   ],
   "2027-01-13": [
    {
-    "eps": "$1.88",
+    "eps": "$1.86",
     "fq": "Dec/2026",
     "lastYearEps": "$1.76",
-    "marketCap": 241919115000,
+    "marketCap": 239697740000,
     "name": "Wells Fargo & Company",
     "symbol": "WFC",
     "time": "tbd"
@@ -44,7 +53,7 @@
     "eps": "$2.39",
     "fq": "Dec/2026",
     "lastYearEps": "$1.81",
-    "marketCap": 192979763000,
+    "marketCap": 190745248000,
     "name": "Citigroup Inc.",
     "symbol": "C",
     "time": "tbd"
@@ -53,7 +62,7 @@
     "eps": "$0.20",
     "fq": "Dec/2026",
     "lastYearEps": "$0.21",
-    "marketCap": 52529865000,
+    "marketCap": 53462827000,
     "name": "Infosys Limited",
     "symbol": "INFY",
     "time": "tbd"
@@ -62,7 +71,7 @@
     "eps": "$0.65",
     "fq": "Dec/2026",
     "lastYearEps": "$0.60",
-    "marketCap": 5533671400,
+    "marketCap": 5452176900,
     "name": "Home BancShares, Inc.",
     "symbol": "HOMB",
     "time": "tbd"
@@ -71,7 +80,7 @@
     "eps": "$0.82",
     "fq": "Dec/2026",
     "lastYearEps": "$0.71",
-    "marketCap": 4076941310,
+    "marketCap": 3988442110,
     "name": "United Community Banks, Inc.",
     "symbol": "UCB",
     "time": "tbd"
@@ -80,7 +89,7 @@
     "eps": "$1.38",
     "fq": "Nov/2026",
     "lastYearEps": "$1.28",
-    "marketCap": 2702760190,
+    "marketCap": 2622016510,
     "name": "H. B. Fuller Company",
     "symbol": "FUL",
     "time": "tbd"
@@ -88,10 +97,10 @@
   ],
   "2027-01-14": [
    {
-    "eps": "$5.94",
+    "eps": "$5.91",
     "fq": "Dec/2026",
     "lastYearEps": "$5.23",
-    "marketCap": 844085460000,
+    "marketCap": 835932780000,
     "name": "J P Morgan Chase & Co",
     "symbol": "JPM",
     "time": "bmo"
@@ -100,34 +109,16 @@
     "eps": "$5.64",
     "fq": "Nov/2026",
     "lastYearEps": "$3.68",
-    "marketCap": 18421424100,
+    "marketCap": 18447751200,
     "name": "TD SYNNEX Corporation",
     "symbol": "SNX",
-    "time": "tbd"
-   },
-   {
-    "eps": "$1.26",
-    "fq": "Nov/2026",
-    "lastYearEps": "$1.20",
-    "marketCap": 13876940800,
-    "name": "RPM International Inc.",
-    "symbol": "RPM",
-    "time": "tbd"
-   },
-   {
-    "eps": "$1.68",
-    "fq": "Nov/2026",
-    "lastYearEps": "$1.84",
-    "marketCap": 6793557000,
-    "name": "Commercial Metals Company",
-    "symbol": "CMC",
     "time": "tbd"
    },
    {
     "eps": "$1.33",
     "fq": "Nov/2026",
     "lastYearEps": "$1.28",
-    "marketCap": 3125939460,
+    "marketCap": 3122189570,
     "name": "WD-40 Company",
     "symbol": "WDFC",
     "time": "tbd"
@@ -136,7 +127,7 @@
     "eps": "$0.05",
     "fq": "Nov/2026",
     "lastYearEps": "$0.08",
-    "marketCap": 2416647680,
+    "marketCap": 2357705220,
     "name": "Neogen Corporation",
     "symbol": "NEOG",
     "time": "tbd"
@@ -144,10 +135,10 @@
   ],
   "2027-01-15": [
    {
-    "eps": "$1.13",
+    "eps": "$1.12",
     "fq": "Dec/2026",
     "lastYearEps": "$0.98",
-    "marketCap": 322929787000,
+    "marketCap": 321135739000,
     "name": "Bank of America Corporation",
     "symbol": "BAC",
     "time": "bmo"
@@ -156,7 +147,7 @@
     "eps": "$0.41",
     "fq": "Dec/2026",
     "lastYearEps": "$0.43",
-    "marketCap": 146904039000,
+    "marketCap": 146185683000,
     "name": "HDFC Bank Limited",
     "symbol": "HDB",
     "time": "tbd"
@@ -165,7 +156,7 @@
     "eps": "$0.43",
     "fq": "Dec/2026",
     "lastYearEps": "$0.35",
-    "marketCap": 133965709000,
+    "marketCap": 133643502000,
     "name": "ICICI Bank Limited",
     "symbol": "IBN",
     "time": "tbd"
@@ -174,7 +165,7 @@
     "eps": "$1.43",
     "fq": "Dec/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 88381604000,
+    "marketCap": 87493427000,
     "name": "U.S. Bancorp",
     "symbol": "USB",
     "time": "bmo"
@@ -183,16 +174,16 @@
     "eps": "$5.09",
     "fq": "Dec/2026",
     "lastYearEps": "$4.88",
-    "marketCap": 84442292000,
+    "marketCap": 83660644000,
     "name": "PNC Financial Services Group, Inc. (The)",
     "symbol": "PNC",
     "time": "bmo"
    },
    {
-    "eps": "$3.66",
+    "eps": "$3.64",
     "fq": "Dec/2026",
     "lastYearEps": "$2.97",
-    "marketCap": 44400415000,
+    "marketCap": 43733823000,
     "name": "State Street Corporation",
     "symbol": "STT",
     "time": "tbd"
@@ -201,7 +192,7 @@
     "eps": "$5",
     "fq": "Dec/2026",
     "lastYearEps": "$4.72",
-    "marketCap": 29688059900,
+    "marketCap": 29267796000,
     "name": "M&T Bank Corporation",
     "symbol": "MTB",
     "time": "tbd"
@@ -210,7 +201,7 @@
     "eps": "$0.70",
     "fq": "Dec/2026",
     "lastYearEps": "$0.57",
-    "marketCap": 22435035100,
+    "marketCap": 22239799300,
     "name": "Regions Financial Corporation",
     "symbol": "RF",
     "time": "tbd"
@@ -219,7 +210,7 @@
     "eps": "$0.04",
     "fq": "Dec/2026",
     "lastYearEps": "$0.03",
-    "marketCap": 21787809800,
+    "marketCap": 21985880100,
     "name": "Wipro Limited",
     "symbol": "WIT",
     "time": "tbd"
@@ -228,13 +219,13 @@
     "eps": "$2.57",
     "fq": "Dec/2026",
     "lastYearEps": "$2.48",
-    "marketCap": 7127611900,
+    "marketCap": 7007917100,
     "name": "BOK Financial Corporation",
     "symbol": "BOKF",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-08T07:45:36+00:00",
+ "updatedAt": "2026-12-08T22:33:11+00:00",
  "week": "2027-01-11"
 }

@@ -2080,6 +2080,10 @@
   "lastTime": "amc",
   "lastTimeDate": "2026-10-27"
  },
+ "CALM": {
+  "lastTime": "bmo",
+  "lastTimeDate": "2027-01-06"
+ },
  "CALX": {
   "lastTime": "amc",
   "lastTimeDate": "2026-11-02"
@@ -2543,7 +2547,7 @@
  },
  "CMC": {
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-15"
+  "lastTimeDate": "2027-01-07"
  },
  "CMCSA": {
   "checkedAt": "2026-10-09T08:13:39+00:00",
@@ -4978,6 +4982,8 @@
  "GME": {
   "checkedAt": "2026-10-24T22:43:54+00:00",
   "label": "GameStop",
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-08",
   "logo": "GME.svg",
   "logoSource": "wikidata",
   "website": "https://www.gamestop.com"
@@ -9505,6 +9511,8 @@
  "RPM": {
   "checkedAt": "2026-10-09T08:12:45+00:00",
   "label": "RPM International",
+  "lastTime": "bmo",
+  "lastTimeDate": "2027-01-05",
   "logo": "RPM.svg",
   "logoSource": "wikidata",
   "website": "https://www.rpminc.com"

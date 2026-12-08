@@ -5,10 +5,10 @@
     "eps": "$4.88",
     "fq": "Oct/2026",
     "lastYearEps": "",
-    "marketCap": 13412917200,
+    "marketCap": 13328142300,
     "name": "Toll Brothers, Inc.",
     "symbol": "TOL",
-    "time": "amc"
+    "time": "tbd"
    }
   ],
   "2026-12-08": [
@@ -16,7 +16,7 @@
     "eps": "",
     "fq": "Sep/2026",
     "lastYearEps": "N/A",
-    "marketCap": 193096417000,
+    "marketCap": 192567886000,
     "name": "BHP Group Limited",
     "symbol": "BHP",
     "time": "tbd"
@@ -25,7 +25,7 @@
     "eps": "$3.09",
     "fq": "Oct/2026",
     "lastYearEps": "$1.90",
-    "marketCap": 77890716000,
+    "marketCap": 76635496000,
     "name": "Synopsys, Inc.",
     "symbol": "SNPS",
     "time": "amc"
@@ -34,25 +34,16 @@
     "eps": "$36.06",
     "fq": "Nov/2026",
     "lastYearEps": "$31.04",
-    "marketCap": 50632634000,
+    "marketCap": 52098347000,
     "name": "AutoZone, Inc.",
     "symbol": "AZO",
-    "time": "bmo"
-   },
-   {
-    "eps": "$1.16",
-    "fq": "Oct/2026",
-    "lastYearEps": "N/A",
-    "marketCap": 33662185500,
-    "name": "Sunbelt Rentals Holdings, Inc.",
-    "symbol": "SUNB",
     "time": "bmo"
    },
    {
     "eps": "$5.78",
     "fq": "Oct/2026",
     "lastYearEps": "$5.53",
-    "marketCap": 26704459800,
+    "marketCap": 26557728800,
     "name": "Caseys General Stores, Inc.",
     "symbol": "CASY",
     "time": "amc"
@@ -61,7 +52,7 @@
     "eps": "$0.08",
     "fq": "Oct/2026",
     "lastYearEps": "$0.08",
-    "marketCap": 14997849100,
+    "marketCap": 13456387100,
     "name": "SailPoint, Inc.",
     "symbol": "SAIL",
     "time": "bmo"
@@ -70,16 +61,16 @@
     "eps": "$0.20",
     "fq": "Oct/2026",
     "lastYearEps": "$0.24",
-    "marketCap": 12713424900,
+    "marketCap": 12965675000,
     "name": "GameStop Corporation",
     "symbol": "GME",
-    "time": "tbd"
+    "time": "bmo"
    },
    {
     "eps": "$0.99",
     "fq": "Oct/2026",
     "lastYearEps": "$2.59",
-    "marketCap": 10829726700,
+    "marketCap": 10231009300,
     "name": "lululemon athletica inc.",
     "symbol": "LULU",
     "time": "amc"
@@ -88,7 +79,7 @@
     "eps": "($0.01)",
     "fq": "Oct/2026",
     "lastYearEps": "($1.96)",
-    "marketCap": 7742003700,
+    "marketCap": 7606590500,
     "name": "Navan, Inc.",
     "symbol": "NAVN",
     "time": "amc"
@@ -97,7 +88,7 @@
     "eps": "$0.86",
     "fq": "Oct/2026",
     "lastYearEps": "$0.72",
-    "marketCap": 7671195600,
+    "marketCap": 7358785000,
     "name": "Core & Main, Inc.",
     "symbol": "CNM",
     "time": "bmo"
@@ -106,7 +97,7 @@
     "eps": "$0.77",
     "fq": "Oct/2026",
     "lastYearEps": "$0.75",
-    "marketCap": 5574321700,
+    "marketCap": 5496504300,
     "name": "Ollie's Bargain Outlet Holdings, Inc.",
     "symbol": "OLLI",
     "time": "bmo"
@@ -115,7 +106,7 @@
     "eps": "($0.22)",
     "fq": "Oct/2026",
     "lastYearEps": "($0.29)",
-    "marketCap": 5291898400,
+    "marketCap": 5293034500,
     "name": "Braze, Inc.",
     "symbol": "BRZE",
     "time": "amc"
@@ -124,34 +115,34 @@
     "eps": "$0.46",
     "fq": "Oct/2026",
     "lastYearEps": "$0.44",
-    "marketCap": 5288402400,
+    "marketCap": 5061233700,
     "name": "AeroVironment, Inc.",
     "symbol": "AVAV",
     "time": "amc"
    },
    {
-    "eps": "$1.22",
-    "fq": "Oct/2026",
-    "lastYearEps": "$1.03",
-    "marketCap": 4091301630,
-    "name": "Academy Sports and Outdoors, Inc.",
-    "symbol": "ASO",
-    "time": "bmo"
-   },
-   {
     "eps": "$1.36",
     "fq": "Oct/2026",
     "lastYearEps": "$1.33",
-    "marketCap": 3974612220,
+    "marketCap": 3940785920,
     "name": "Korn Ferry",
     "symbol": "KFY",
+    "time": "bmo"
+   },
+   {
+    "eps": "$1.22",
+    "fq": "Oct/2026",
+    "lastYearEps": "$1.03",
+    "marketCap": 3819738620,
+    "name": "Academy Sports and Outdoors, Inc.",
+    "symbol": "ASO",
     "time": "bmo"
    },
    {
     "eps": "$0.17",
     "fq": "Oct/2026",
     "lastYearEps": "$0.41",
-    "marketCap": 3849191420,
+    "marketCap": 3797413120,
     "name": "Thor Industries, Inc.",
     "symbol": "THO",
     "time": "bmo"
@@ -160,7 +151,7 @@
     "eps": "",
     "fq": "Oct/2026",
     "lastYearEps": "$1.21",
-    "marketCap": 3592479740,
+    "marketCap": 3613115390,
     "name": "Brady Corporation",
     "symbol": "BRC",
     "time": "bmo"
@@ -169,7 +160,7 @@
     "eps": "$0.67",
     "fq": "Oct/2026",
     "lastYearEps": "$0.56",
-    "marketCap": 3062443010,
+    "marketCap": 2933986820,
     "name": "United Natural Foods, Inc.",
     "symbol": "UNFI",
     "time": "bmo"
@@ -178,18 +169,9 @@
     "eps": "$1.24",
     "fq": "Oct/2026",
     "lastYearEps": "$1.10",
-    "marketCap": 2394010880,
+    "marketCap": 2388427010,
     "name": "John Wiley & Sons, Inc.",
     "symbol": "WLY",
-    "time": "bmo"
-   },
-   {
-    "eps": "",
-    "fq": "Oct/2026",
-    "lastYearEps": "$1.10",
-    "marketCap": 2394010880,
-    "name": "John Wiley & Sons, Inc.",
-    "symbol": "WLYB",
     "time": "bmo"
    }
   ],
@@ -198,7 +180,7 @@
     "eps": "$3.45",
     "fq": "Oct/2026",
     "lastYearEps": "$1.61",
-    "marketCap": 1514099970000,
+    "marketCap": 1480875440000,
     "name": "Broadcom Inc.",
     "symbol": "AVGO",
     "time": "amc"
@@ -207,7 +189,7 @@
     "eps": "$5.11",
     "fq": "Nov/2026",
     "lastYearEps": "$4.55",
-    "marketCap": 85079122000,
+    "marketCap": 83642974000,
     "name": "Adobe Inc.",
     "symbol": "ADBE",
     "time": "amc"
@@ -216,7 +198,7 @@
     "eps": "$0.19",
     "fq": "Oct/2026",
     "lastYearEps": "$0.14",
-    "marketCap": 8122949600,
+    "marketCap": 8199316000,
     "name": "Chewy, Inc.",
     "symbol": "CHWY",
     "time": "bmo"
@@ -225,7 +207,7 @@
     "eps": "$0.44",
     "fq": "Oct/2026",
     "lastYearEps": "$0.77",
-    "marketCap": 6975709700,
+    "marketCap": 7089038800,
     "name": "The Campbell's Company",
     "symbol": "CPB",
     "time": "bmo"
@@ -234,7 +216,7 @@
     "eps": "($5.42)",
     "fq": "Oct/2026",
     "lastYearEps": "($5.20)",
-    "marketCap": 4795081200,
+    "marketCap": 4767221800,
     "name": "Vail Resorts, Inc.",
     "symbol": "MTN",
     "time": "amc"
@@ -243,7 +225,7 @@
     "eps": "",
     "fq": "Sep/2026",
     "lastYearEps": "$0.45",
-    "marketCap": 3369328900,
+    "marketCap": 3248958460,
     "name": "Kenon Holdings Ltd.",
     "symbol": "KEN",
     "time": "tbd"
@@ -254,16 +236,16 @@
     "eps": "$4.90",
     "fq": "Nov/2026",
     "lastYearEps": "$4.34",
-    "marketCap": 489675653000,
+    "marketCap": 485993251000,
     "name": "Costco Wholesale Corporation",
     "symbol": "COST",
     "time": "amc"
    },
    {
-    "eps": "$1.77",
+    "eps": "$1.76",
     "fq": "Oct/2026",
     "lastYearEps": "$0.64",
-    "marketCap": 39424188000,
+    "marketCap": 38343606000,
     "name": "Ciena Corporation",
     "symbol": "CIEN",
     "time": "bmo"
@@ -272,7 +254,7 @@
     "eps": "$0.51",
     "fq": "Sep/2026",
     "lastYearEps": "$0.60",
-    "marketCap": 5495399900,
+    "marketCap": 5393022000,
     "name": "Birkenstock Holding plc",
     "symbol": "BIRK",
     "time": "bmo"
@@ -281,7 +263,7 @@
     "eps": "($0.08)",
     "fq": "Oct/2026",
     "lastYearEps": "($0.19)",
-    "marketCap": 4115120640,
+    "marketCap": 3911365890,
     "name": "Planet Labs PBC",
     "symbol": "PL",
     "time": "amc"
@@ -290,7 +272,7 @@
     "eps": "",
     "fq": "Oct/2026",
     "lastYearEps": "$0.49",
-    "marketCap": 3667847420,
+    "marketCap": 3698740480,
     "name": "National Beverage Corp.",
     "symbol": "FIZZ",
     "time": "tbd"
@@ -299,7 +281,7 @@
     "eps": "($0.09)",
     "fq": "Oct/2026",
     "lastYearEps": "($0.02)",
-    "marketCap": 3013154820,
+    "marketCap": 2928905470,
     "name": "Uranium Energy Corp.",
     "symbol": "UEC",
     "time": "bmo"
@@ -307,6 +289,6 @@
   ],
   "2026-12-11": []
  },
- "updatedAt": "2026-12-08T07:44:37+00:00",
+ "updatedAt": "2026-12-08T22:32:13+00:00",
  "week": "2026-12-07"
 }
