@@ -2054,6 +2054,10 @@
   "lastTime": "amc",
   "lastTimeDate": "2026-11-11"
  },
+ "CAG": {
+  "lastTime": "bmo",
+  "lastTimeDate": "2027-01-06"
+ },
  "CAH": {
   "checkedAt": "2026-10-09T08:20:44+00:00",
   "label": "Cardinal Health",
@@ -3020,6 +3024,8 @@
  "CTAS": {
   "checkedAt": "2026-10-31T22:48:19+00:00",
   "label": "Cintas",
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-17",
   "logo": "CTAS.svg",
   "logoSource": "wikidata",
   "website": "https://www.cintas.com"
@@ -8833,7 +8839,7 @@
   "checkedAt": "2026-10-09T08:12:53+00:00",
   "label": "PNC Financial Services",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-15",
+  "lastTimeDate": "2027-01-15",
   "logo": "PNC.svg",
   "logoSource": "wikidata",
   "website": "https://www.pnc.com"
@@ -9635,8 +9641,13 @@
   "lastTimeDate": "2026-11-03"
  },
  "S": {
+  "checkedAt": "2026-12-08T00:41:39+00:00",
+  "label": "SentinelOne",
   "lastTime": "amc",
-  "lastTimeDate": "2026-12-03"
+  "lastTimeDate": "2026-12-03",
+  "logo": "S.svg",
+  "logoSource": "wikidata",
+  "website": "https://www.sentinelone.com"
  },
  "SAH": {
   "lastTime": "bmo",
