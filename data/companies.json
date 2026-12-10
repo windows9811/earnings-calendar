@@ -2028,7 +2028,7 @@
   "checkedAt": "2026-10-09T08:12:48+00:00",
   "label": "Citigroup",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-13",
+  "lastTimeDate": "2027-01-14",
   "logo": "C.svg",
   "logoSource": "wikidata",
   "website": "https://www.citigroup.com"
@@ -5272,6 +5272,8 @@
  "HEI": {
   "checkedAt": "2026-10-31T22:48:21+00:00",
   "label": "HEICO",
+  "lastTime": "amc",
+  "lastTimeDate": "2026-12-15",
   "logo": "HEI.svg",
   "logoSource": "wikipedia",
   "website": "https://www.heico.com"
@@ -5279,6 +5281,8 @@
  "HEI.A": {
   "checkedAt": "2026-10-31T22:48:23+00:00",
   "label": "",
+  "lastTime": "amc",
+  "lastTimeDate": "2026-12-15",
   "logo": "HEI-A.svg",
   "logoSource": "wikipedia",
   "website": ""
@@ -8505,6 +8509,8 @@
  "PAYX": {
   "checkedAt": "2026-10-31T22:48:22+00:00",
   "label": "Paychex",
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-22",
   "logo": "PAYX.svg",
   "logoSource": "wikidata",
   "website": "https://www.paychex.com"

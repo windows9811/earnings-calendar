@@ -5,7 +5,7 @@
     "eps": "$1.56",
     "fq": "Nov/2026",
     "lastYearEps": "$1.95",
-    "marketCap": 286650171000,
+    "marketCap": 293846680000,
     "name": "Oracle Corporation",
     "symbol": "ORCL",
     "time": "amc"
@@ -14,7 +14,7 @@
     "eps": "($1.27)",
     "fq": "Sep/2026",
     "lastYearEps": "($2.45)",
-    "marketCap": 6598132200,
+    "marketCap": 6304087000,
     "name": "Abivax SA",
     "symbol": "ABVX",
     "time": "amc"
@@ -22,10 +22,37 @@
   ],
   "2026-12-15": [
    {
+    "eps": "",
+    "fq": "Sep/2026",
+    "lastYearEps": "N/A",
+    "marketCap": 192486670000,
+    "name": "BHP Group Limited",
+    "symbol": "BHP",
+    "time": "tbd"
+   },
+   {
+    "eps": "$1.62",
+    "fq": "Oct/2026",
+    "lastYearEps": "$1.33",
+    "marketCap": 49929732000,
+    "name": "Heico Corporation",
+    "symbol": "HEI",
+    "time": "amc"
+   },
+   {
+    "eps": "",
+    "fq": "Oct/2026",
+    "lastYearEps": "$1.33",
+    "marketCap": 49929732000,
+    "name": "Heico Corporation",
+    "symbol": "HEI.A",
+    "time": "amc"
+   },
+   {
     "eps": "$3.46",
     "fq": "Oct/2026",
     "lastYearEps": "$3.03",
-    "marketCap": 18269392900,
+    "marketCap": 18493859800,
     "name": "Nordson Corporation",
     "symbol": "NDSN",
     "time": "amc"
@@ -34,7 +61,7 @@
     "eps": "$0.70",
     "fq": "Nov/2026",
     "lastYearEps": "$0.65",
-    "marketCap": 2795488510,
+    "marketCap": 2816177660,
     "name": "Worthington Enterprises, Inc.",
     "symbol": "WOR",
     "time": "amc"
@@ -45,7 +72,7 @@
     "eps": "$3.54",
     "fq": "Nov/2026",
     "lastYearEps": "$2.30",
-    "marketCap": 24348313600,
+    "marketCap": 24291678200,
     "name": "Jabil Inc.",
     "symbol": "JBL",
     "time": "bmo"
@@ -54,7 +81,7 @@
     "eps": "$1.44",
     "fq": "Nov/2026",
     "lastYearEps": "$2.03",
-    "marketCap": 18691821600,
+    "marketCap": 18156546000,
     "name": "Lennar Corporation",
     "symbol": "LEN",
     "time": "amc"
@@ -63,7 +90,7 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$2.03",
-    "marketCap": 18691821600,
+    "marketCap": 18156546000,
     "name": "Lennar Corporation",
     "symbol": "LEN.B",
     "time": "amc"
@@ -72,7 +99,7 @@
     "eps": "$0.97",
     "fq": "Oct/2026",
     "lastYearEps": "$0.91",
-    "marketCap": 10098689000,
+    "marketCap": 10011598800,
     "name": "Toro Company (The)",
     "symbol": "TTC",
     "time": "bmo"
@@ -81,7 +108,7 @@
     "eps": "$1.24",
     "fq": "Oct/2026",
     "lastYearEps": "$0.88",
-    "marketCap": 3221457920,
+    "marketCap": 3232008700,
     "name": "ABM Industries Incorporated",
     "symbol": "ABM",
     "time": "bmo"
@@ -92,7 +119,7 @@
     "eps": "$37.95",
     "fq": "Nov/2026",
     "lastYearEps": "$4.61",
-    "marketCap": 768139720000,
+    "marketCap": 753447990000,
     "name": "Micron Technology, Inc.",
     "symbol": "MU",
     "time": "amc"
@@ -101,7 +128,7 @@
     "eps": "$3.90",
     "fq": "Nov/2026",
     "lastYearEps": "$3.94",
-    "marketCap": 165809816000,
+    "marketCap": 169031156000,
     "name": "Accenture plc",
     "symbol": "ACN",
     "time": "bmo"
@@ -110,7 +137,7 @@
     "eps": "$1.36",
     "fq": "Nov/2026",
     "lastYearEps": "$1.21",
-    "marketCap": 87412113000,
+    "marketCap": 88051401000,
     "name": "Cintas Corporation",
     "symbol": "CTAS",
     "time": "bmo"
@@ -119,34 +146,16 @@
     "eps": "$0.36",
     "fq": "Nov/2026",
     "lastYearEps": "$0.53",
-    "marketCap": 50782708000,
+    "marketCap": 51064918000,
     "name": "Nike, Inc.",
     "symbol": "NKE",
     "time": "amc"
    },
    {
-    "eps": "$1.62",
-    "fq": "Oct/2026",
-    "lastYearEps": "$1.33",
-    "marketCap": 49409835000,
-    "name": "Heico Corporation",
-    "symbol": "HEI",
-    "time": "tbd"
-   },
-   {
-    "eps": "",
-    "fq": "Oct/2026",
-    "lastYearEps": "$1.33",
-    "marketCap": 49409835000,
-    "name": "Heico Corporation",
-    "symbol": "HEI.A",
-    "time": "tbd"
-   },
-   {
     "eps": "$0.96",
     "fq": "Nov/2026",
     "lastYearEps": "$1.10",
-    "marketCap": 17751613400,
+    "marketCap": 17494964200,
     "name": "General Mills, Inc.",
     "symbol": "GIS",
     "time": "bmo"
@@ -155,7 +164,7 @@
     "eps": "$1.17",
     "fq": "Sep/2026",
     "lastYearEps": "$2.11",
-    "marketCap": 12518299600,
+    "marketCap": 12839281700,
     "name": "Korea Electric Power Corporation",
     "symbol": "KEP",
     "time": "tbd"
@@ -164,16 +173,16 @@
     "eps": "$5.03",
     "fq": "Nov/2026",
     "lastYearEps": "$4.51",
-    "marketCap": 11551587300,
+    "marketCap": 11921568800,
     "name": "FactSet Research Systems Inc.",
     "symbol": "FDS",
     "time": "bmo"
    },
    {
-    "eps": "$0.41",
+    "eps": "$0.40",
     "fq": "Nov/2026",
     "lastYearEps": "$0.51",
-    "marketCap": 7064493600,
+    "marketCap": 7219211300,
     "name": "CarMax Inc",
     "symbol": "KMX",
     "time": "bmo"
@@ -182,7 +191,7 @@
     "eps": "$0.04",
     "fq": "Nov/2026",
     "lastYearEps": "$0.04",
-    "marketCap": 6013978100,
+    "marketCap": 6529630200,
     "name": "BlackBerry Limited",
     "symbol": "BB",
     "time": "bmo"
@@ -191,7 +200,7 @@
     "eps": "$1.21",
     "fq": "Nov/2026",
     "lastYearEps": "$1.92",
-    "marketCap": 2799946750,
+    "marketCap": 2728246780,
     "name": "KB Home",
     "symbol": "KBH",
     "time": "tbd"
@@ -199,19 +208,10 @@
   ],
   "2026-12-18": [
    {
-    "eps": "$1.29",
-    "fq": "Nov/2026",
-    "lastYearEps": "$1.26",
-    "marketCap": 41265254000,
-    "name": "Paychex, Inc.",
-    "symbol": "PAYX",
-    "time": "tbd"
-   },
-   {
-    "eps": "$0.22",
+    "eps": "$0.23",
     "fq": "Nov/2026",
     "lastYearEps": "$0.34",
-    "marketCap": 38213820000,
+    "marketCap": 39007142000,
     "name": "Carnival Corporation Ltd.",
     "symbol": "CCL",
     "time": "tbd"
@@ -220,7 +220,7 @@
     "eps": "$2.28",
     "fq": "Nov/2026",
     "lastYearEps": "$2.08",
-    "marketCap": 26966556700,
+    "marketCap": 27109115900,
     "name": "Darden Restaurants, Inc.",
     "symbol": "DRI",
     "time": "bmo"
@@ -229,13 +229,13 @@
     "eps": "$0.87",
     "fq": "Nov/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 7295474700,
+    "marketCap": 7040580600,
     "name": "Lamb Weston Holdings, Inc.",
     "symbol": "LW",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-09T06:47:15+00:00",
+ "updatedAt": "2026-12-10T01:39:39+00:00",
  "week": "2026-12-14"
 }
