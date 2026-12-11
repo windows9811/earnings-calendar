@@ -2234,6 +2234,8 @@
  "CCL": {
   "checkedAt": "2026-10-09T08:12:43+00:00",
   "label": "Carnival Corporation",
+  "lastTime": "bmo",
+  "lastTimeDate": "2026-12-18",
   "logo": "CCL.svg",
   "logoSource": "wikidata",
   "website": "https://www.carnivalplc.com"
@@ -2420,8 +2422,13 @@
   "website": "https://corporate.charter.com"
  },
  "CHWY": {
+  "checkedAt": "2026-12-11T04:36:13+00:00",
+  "label": "Chewy",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-12-09"
+  "lastTimeDate": "2026-12-09",
+  "logo": "CHWY.png",
+  "logoSource": "wikidata",
+  "website": "https://www.chewy.com"
  },
  "CHYM": {
   "checkedAt": "2026-10-09T08:20:25+00:00",
@@ -6188,6 +6195,10 @@
   "logoSource": "wikidata",
   "website": "https://www.kbfg.com"
  },
+ "KBH": {
+  "lastTime": "amc",
+  "lastTimeDate": "2026-12-22"
+ },
  "KBR": {
   "lastTime": "bmo",
   "lastTimeDate": "2026-10-29"
@@ -8796,7 +8807,7 @@
   "checkedAt": "2026-10-09T08:12:52+00:00",
   "label": "Prologis",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-15",
+  "lastTimeDate": "2027-01-21",
   "logo": "PLD.svg",
   "logoSource": "wikidata",
   "website": "https://www.prologis.com"
@@ -12421,7 +12432,7 @@
  },
  "ZION": {
   "lastTime": "amc",
-  "lastTimeDate": "2026-10-19"
+  "lastTimeDate": "2027-01-19"
  },
  "ZLAB": {
   "lastTime": "bmo",

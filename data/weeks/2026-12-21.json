@@ -16,16 +16,25 @@
     "eps": "$1.29",
     "fq": "Nov/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 41222537000,
+    "marketCap": 41083707000,
     "name": "Paychex, Inc.",
     "symbol": "PAYX",
     "time": "bmo"
+   },
+   {
+    "eps": "$1.21",
+    "fq": "Nov/2026",
+    "lastYearEps": "$1.92",
+    "marketCap": 2813314560,
+    "name": "KB Home",
+    "symbol": "KBH",
+    "time": "amc"
    }
   ],
   "2026-12-23": [],
   "2026-12-24": [],
   "2026-12-25": []
  },
- "updatedAt": "2026-12-10T10:27:29+00:00",
+ "updatedAt": "2026-12-11T04:35:16+00:00",
  "week": "2026-12-21"
 }
