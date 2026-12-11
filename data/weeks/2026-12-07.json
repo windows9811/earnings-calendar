@@ -235,7 +235,7 @@
    {
     "eps": "$4.92",
     "fq": "Nov/2026",
-    "lastYearEps": "$4.34",
+    "lastYearEps": "",
     "marketCap": 479133598000,
     "name": "Costco Wholesale Corporation",
     "symbol": "COST",
@@ -244,7 +244,7 @@
    {
     "eps": "$1.76",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.64",
+    "lastYearEps": "",
     "marketCap": 37472903000,
     "name": "Ciena Corporation",
     "symbol": "CIEN",
@@ -253,7 +253,7 @@
    {
     "eps": "$0.51",
     "fq": "Sep/2026",
-    "lastYearEps": "$0.60",
+    "lastYearEps": "",
     "marketCap": 5366601700,
     "name": "Birkenstock Holding plc",
     "symbol": "BIRK",
@@ -262,7 +262,7 @@
    {
     "eps": "($0.08)",
     "fq": "Oct/2026",
-    "lastYearEps": "($0.19)",
+    "lastYearEps": "",
     "marketCap": 4300683300,
     "name": "Planet Labs PBC",
     "symbol": "PL",
@@ -271,7 +271,7 @@
    {
     "eps": "",
     "fq": "Oct/2026",
-    "lastYearEps": "$0.49",
+    "lastYearEps": "",
     "marketCap": 3782994430,
     "name": "National Beverage Corp.",
     "symbol": "FIZZ",
@@ -280,7 +280,7 @@
    {
     "eps": "($0.09)",
     "fq": "Oct/2026",
-    "lastYearEps": "($0.02)",
+    "lastYearEps": "",
     "marketCap": 2973508100,
     "name": "Uranium Energy Corp.",
     "symbol": "UEC",
@@ -289,6 +289,6 @@
   ],
   "2026-12-11": []
  },
- "updatedAt": "2026-12-11T04:34:51+00:00",
+ "updatedAt": "2026-12-11T11:36:51+00:00",
  "week": "2026-12-07"
 }
