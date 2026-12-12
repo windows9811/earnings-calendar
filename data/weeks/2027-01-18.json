@@ -6,7 +6,7 @@
     "eps": "$0.31",
     "fq": "Dec/2026",
     "lastYearEps": "N/A",
-    "marketCap": 1873915150000,
+    "marketCap": 1890755670000,
     "name": "Space Exploration Technologies Corp.",
     "symbol": "SPCX",
     "time": "tbd"
@@ -15,7 +15,7 @@
     "eps": "$0.67",
     "fq": "Dec/2026",
     "lastYearEps": "$0.56",
-    "marketCap": 246133178000,
+    "marketCap": 246338486000,
     "name": "Netflix, Inc.",
     "symbol": "NFLX",
     "time": "tbd"
@@ -24,7 +24,7 @@
     "eps": "$2.05",
     "fq": "Dec/2026",
     "lastYearEps": "$1.83",
-    "marketCap": 99589292000,
+    "marketCap": 95315935000,
     "name": "3M Company",
     "symbol": "MMM",
     "time": "tbd"
@@ -33,16 +33,16 @@
     "eps": "$0.31",
     "fq": "Dec/2026",
     "lastYearEps": "$0.26",
-    "marketCap": 61311791000,
+    "marketCap": 59304014000,
     "name": "Fastenal Company",
     "symbol": "FAST",
-    "time": "tbd"
+    "time": "bmo"
    },
    {
     "eps": "$1.20",
     "fq": "Dec/2026",
     "lastYearEps": "$1.08",
-    "marketCap": 44152132000,
+    "marketCap": 42516533000,
     "name": "Fifth Third Bancorp",
     "symbol": "FITB",
     "time": "tbd"
@@ -51,7 +51,7 @@
     "eps": "$1.33",
     "fq": "Dec/2026",
     "lastYearEps": "$2.03",
-    "marketCap": 39644254000,
+    "marketCap": 38286336000,
     "name": "D.R. Horton, Inc.",
     "symbol": "DHI",
     "time": "tbd"
@@ -60,7 +60,7 @@
     "eps": "$0.72",
     "fq": "Dec/2026",
     "lastYearEps": "$0.65",
-    "marketCap": 36125966000,
+    "marketCap": 35038515000,
     "name": "Interactive Brokers Group, Inc.",
     "symbol": "IBKR",
     "time": "tbd"
@@ -69,7 +69,7 @@
     "eps": "$1.32",
     "fq": "Dec/2026",
     "lastYearEps": "$3.10",
-    "marketCap": 34542768000,
+    "marketCap": 33187960800,
     "name": "United Airlines Holdings, Inc.",
     "symbol": "UAL",
     "time": "tbd"
@@ -78,7 +78,7 @@
     "eps": "$0.49",
     "fq": "Dec/2026",
     "lastYearEps": "$0.41",
-    "marketCap": 20042496000,
+    "marketCap": 19303309300,
     "name": "KeyCorp",
     "symbol": "KEY",
     "time": "tbd"
@@ -87,7 +87,7 @@
     "eps": "$3.42",
     "fq": "Dec/2026",
     "lastYearEps": "$3.15",
-    "marketCap": 9414064100,
+    "marketCap": 9115108400,
     "name": "Wintrust Financial Corporation",
     "symbol": "WTFC",
     "time": "tbd"
@@ -96,7 +96,7 @@
     "eps": "$1.70",
     "fq": "Dec/2026",
     "lastYearEps": "$1.75",
-    "marketCap": 8554711000,
+    "marketCap": 8251774000,
     "name": "Zions Bancorporation N.A.",
     "symbol": "ZION",
     "time": "amc"
@@ -105,7 +105,7 @@
     "eps": "$0.47",
     "fq": "Dec/2026",
     "lastYearEps": "$0.50",
-    "marketCap": 5585389600,
+    "marketCap": 5452069900,
     "name": "F.N.B. Corporation",
     "symbol": "FNB",
     "time": "tbd"
@@ -114,7 +114,7 @@
     "eps": "$1.50",
     "fq": "Dec/2026",
     "lastYearEps": "$1.53",
-    "marketCap": 5120541200,
+    "marketCap": 5013062100,
     "name": "Bank OZK",
     "symbol": "OZK",
     "time": "tbd"
@@ -123,7 +123,7 @@
     "eps": "$1.70",
     "fq": "Dec/2026",
     "lastYearEps": "$1.49",
-    "marketCap": 4413518800,
+    "marketCap": 4279149310,
     "name": "Hancock Whitney Corporation",
     "symbol": "HWC",
     "time": "tbd"
@@ -132,7 +132,7 @@
     "eps": "$0.83",
     "fq": "Dec/2026",
     "lastYearEps": "$0.79",
-    "marketCap": 4043372800,
+    "marketCap": 3949340930,
     "name": "ServisFirst Bancshares, Inc.",
     "symbol": "SFBS",
     "time": "tbd"
@@ -141,7 +141,7 @@
     "eps": "$3.25",
     "fq": "Dec/2026",
     "lastYearEps": "$2.73",
-    "marketCap": 3223758850,
+    "marketCap": 3149541890,
     "name": "Nicolet Bankshares Inc.",
     "symbol": "NIC",
     "time": "tbd"
@@ -150,7 +150,7 @@
     "eps": "$0.56",
     "fq": "Dec/2026",
     "lastYearEps": "$0.54",
-    "marketCap": 2839521280,
+    "marketCap": 2735689220,
     "name": "Simmons First National Corporation",
     "symbol": "SFNC",
     "time": "tbd"
@@ -158,10 +158,10 @@
   ],
   "2027-01-20": [
    {
-    "eps": "$2.91",
+    "eps": "$2.65",
     "fq": "Dec/2026",
     "lastYearEps": "$2.46",
-    "marketCap": 641740770000,
+    "marketCap": 619136160000,
     "name": "Johnson & Johnson",
     "symbol": "JNJ",
     "time": "tbd"
@@ -170,7 +170,7 @@
     "eps": "$1.71",
     "fq": "Dec/2026",
     "lastYearEps": "$1.39",
-    "marketCap": 161226375000,
+    "marketCap": 159586664000,
     "name": "The Charles Schwab Corporation",
     "symbol": "SCHW",
     "time": "tbd"
@@ -179,7 +179,7 @@
     "eps": "$9.73",
     "fq": "Dec/2026",
     "lastYearEps": "$11.13",
-    "marketCap": 82984829000,
+    "marketCap": 80093028000,
     "name": "The Travelers Companies, Inc.",
     "symbol": "TRV",
     "time": "tbd"
@@ -188,7 +188,7 @@
     "eps": "$0.37",
     "fq": "Dec/2026",
     "lastYearEps": "$0.39",
-    "marketCap": 73314107000,
+    "marketCap": 71353721000,
     "name": "Kinder Morgan, Inc.",
     "symbol": "KMI",
     "time": "tbd"
@@ -197,7 +197,7 @@
     "eps": "$3.30",
     "fq": "Dec/2026",
     "lastYearEps": "$2.72",
-    "marketCap": 60211704000,
+    "marketCap": 57043722000,
     "name": "TE Connectivity plc",
     "symbol": "TEL",
     "time": "tbd"
@@ -206,7 +206,7 @@
     "eps": "$1.22",
     "fq": "Dec/2026",
     "lastYearEps": "$1.12",
-    "marketCap": 53272809000,
+    "marketCap": 51451109000,
     "name": "Truist Financial Corporation",
     "symbol": "TFC",
     "time": "tbd"
@@ -215,7 +215,7 @@
     "eps": "$6.76",
     "fq": "Dec/2026",
     "lastYearEps": "$6.30",
-    "marketCap": 30544242700,
+    "marketCap": 29738604500,
     "name": "Teledyne Technologies Incorporated",
     "symbol": "TDY",
     "time": "tbd"
@@ -224,7 +224,7 @@
     "eps": "$0.63",
     "fq": "Dec/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 26029666300,
+    "marketCap": 25004030000,
     "name": "Halliburton Company",
     "symbol": "HAL",
     "time": "tbd"
@@ -233,7 +233,7 @@
     "eps": "$1.48",
     "fq": "Dec/2026",
     "lastYearEps": "$1.13",
-    "marketCap": 24267200500,
+    "marketCap": 23361738800,
     "name": "Citizens Financial Group, Inc.",
     "symbol": "CFG",
     "time": "tbd"
@@ -242,7 +242,7 @@
     "eps": "$7.15",
     "fq": "Dec/2026",
     "lastYearEps": "$6.81",
-    "marketCap": 16288605200,
+    "marketCap": 16070040600,
     "name": "CACI International, Inc.",
     "symbol": "CACI",
     "time": "tbd"
@@ -251,7 +251,7 @@
     "eps": "$2.71",
     "fq": "Dec/2026",
     "lastYearEps": "$2.24",
-    "marketCap": 13460395000,
+    "marketCap": 13016096800,
     "name": "Pinnacle Financial Partners, Inc.",
     "symbol": "PNFP",
     "time": "tbd"
@@ -260,7 +260,7 @@
     "eps": "$0.15",
     "fq": "Dec/2026",
     "lastYearEps": "$0.16",
-    "marketCap": 12962223100,
+    "marketCap": 12594973700,
     "name": "Dr. Reddy's Laboratories Ltd",
     "symbol": "RDY",
     "time": "tbd"
@@ -269,7 +269,7 @@
     "eps": "$1.36",
     "fq": "Dec/2026",
     "lastYearEps": "$1.09",
-    "marketCap": 11085654000,
+    "marketCap": 10665628700,
     "name": "Ally Financial Inc.",
     "symbol": "ALLY",
     "time": "tbd"
@@ -278,7 +278,7 @@
     "eps": "$0.82",
     "fq": "Dec/2026",
     "lastYearEps": "$0.31",
-    "marketCap": 9974974500,
+    "marketCap": 9639654400,
     "name": "Knight Transportation, Inc.",
     "symbol": "KNX",
     "time": "tbd"
@@ -287,7 +287,7 @@
     "eps": "$0.66",
     "fq": "Dec/2026",
     "lastYearEps": "$0.62",
-    "marketCap": 8423805400,
+    "marketCap": 8211981300,
     "name": "Old National Bancorp",
     "symbol": "ONB",
     "time": "tbd"
@@ -296,7 +296,7 @@
     "eps": "$0.70",
     "fq": "Dec/2026",
     "lastYearEps": "$0.94",
-    "marketCap": 6060735500,
+    "marketCap": 5931393000,
     "name": "RLI Corp.",
     "symbol": "RLI",
     "time": "tbd"
@@ -305,7 +305,7 @@
     "eps": "",
     "fq": "Dec/2026",
     "lastYearEps": "$0.45",
-    "marketCap": 4986990100,
+    "marketCap": 5002980400,
     "name": "MakeMyTrip Limited",
     "symbol": "MMYT",
     "time": "tbd"
@@ -314,7 +314,7 @@
     "eps": "$0.59",
     "fq": "Dec/2026",
     "lastYearEps": "$0.55",
-    "marketCap": 3991794690,
+    "marketCap": 3914192130,
     "name": "Fulton Financial Corporation",
     "symbol": "FULT",
     "time": "tbd"
@@ -323,7 +323,7 @@
     "eps": "$0.47",
     "fq": "Dec/2026",
     "lastYearEps": "$0.40",
-    "marketCap": 3542907650,
+    "marketCap": 3467860990,
     "name": "CVB Financial Corporation",
     "symbol": "CVBF",
     "time": "tbd"
@@ -332,34 +332,34 @@
     "eps": "$1.04",
     "fq": "Dec/2026",
     "lastYearEps": "$0.94",
-    "marketCap": 2778779650,
+    "marketCap": 2716381950,
     "name": "BankUnited, Inc.",
     "symbol": "BKU",
-    "time": "tbd"
-   },
-   {
-    "eps": "$0.48",
-    "fq": "Dec/2026",
-    "lastYearEps": "$0.42",
-    "marketCap": 2426536700,
-    "name": "Banc of California, Inc.",
-    "symbol": "BANC",
     "time": "tbd"
    },
    {
     "eps": "$1.57",
     "fq": "Dec/2026",
     "lastYearEps": "$1.55",
-    "marketCap": 2401167360,
+    "marketCap": 2414286590,
     "name": "Banner Corporation",
     "symbol": "BANR",
+    "time": "tbd"
+   },
+   {
+    "eps": "$0.48",
+    "fq": "Dec/2026",
+    "lastYearEps": "$0.42",
+    "marketCap": 2375983870,
+    "name": "Banc of California, Inc.",
+    "symbol": "BANC",
     "time": "tbd"
    },
    {
     "eps": "$1.19",
     "fq": "Dec/2026",
     "lastYearEps": "$1.19",
-    "marketCap": 2358514180,
+    "marketCap": 2304281340,
     "name": "First Bancorp",
     "symbol": "FBNC",
     "time": "tbd"
@@ -368,7 +368,7 @@
     "eps": "$1.16",
     "fq": "Dec/2026",
     "lastYearEps": "$1.16",
-    "marketCap": 2347283460,
+    "marketCap": 2302671100,
     "name": "FB Financial Corporation",
     "symbol": "FBK",
     "time": "tbd"
@@ -379,7 +379,7 @@
     "eps": "$5.17",
     "fq": "Dec/2026",
     "lastYearEps": "$3.14",
-    "marketCap": 1765329990000,
+    "marketCap": 1681776050000,
     "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
     "symbol": "TSM",
     "time": "tbd"
@@ -388,7 +388,7 @@
     "eps": "$2.91",
     "fq": "Dec/2026",
     "lastYearEps": "$2.68",
-    "marketCap": 263608599000,
+    "marketCap": 254109057000,
     "name": "Morgan Stanley",
     "symbol": "MS",
     "time": "tbd"
@@ -397,7 +397,7 @@
     "eps": "$15.38",
     "fq": "Dec/2026",
     "lastYearEps": "$14.01",
-    "marketCap": 235423187000,
+    "marketCap": 228047913000,
     "name": "The Goldman Sachs Group, Inc.",
     "symbol": "GS",
     "time": "tbd"
@@ -406,7 +406,7 @@
     "eps": "$15.49",
     "fq": "Dec/2026",
     "lastYearEps": "$13.16",
-    "marketCap": 175967027000,
+    "marketCap": 168485224000,
     "name": "BlackRock, Inc.",
     "symbol": "BLK",
     "time": "tbd"
@@ -415,7 +415,7 @@
     "eps": "$1.55",
     "fq": "Dec/2026",
     "lastYearEps": "$1.44",
-    "marketCap": 121000305000,
+    "marketCap": 118376890000,
     "name": "Prologis, Inc.",
     "symbol": "PLD",
     "time": "bmo"
@@ -424,7 +424,7 @@
     "eps": "$2.03",
     "fq": "Dec/2026",
     "lastYearEps": "$1.90",
-    "marketCap": 21723691000,
+    "marketCap": 20829722600,
     "name": "J.B. Hunt Transport Services, Inc.",
     "symbol": "JBHT",
     "time": "tbd"
@@ -433,7 +433,7 @@
     "eps": "$0.54",
     "fq": "Dec/2026",
     "lastYearEps": "$0.52",
-    "marketCap": 10043525100,
+    "marketCap": 9728046100,
     "name": "First Horizon Corporation",
     "symbol": "FHN",
     "time": "tbd"
@@ -444,7 +444,7 @@
     "eps": "$0.73",
     "fq": "Dec/2026",
     "lastYearEps": "$0.78",
-    "marketCap": 71735042000,
+    "marketCap": 68753457000,
     "name": "SLB Limited",
     "symbol": "SLB",
     "time": "tbd"
@@ -453,7 +453,7 @@
     "eps": "$0.23",
     "fq": "Dec/2026",
     "lastYearEps": "$0.27",
-    "marketCap": 35331764000,
+    "marketCap": 33713516500,
     "name": "Ericsson",
     "symbol": "ERIC",
     "time": "tbd"
@@ -462,7 +462,7 @@
     "eps": "$51.08",
     "fq": "Dec/2026",
     "lastYearEps": "$51.27",
-    "marketCap": 22336839700,
+    "marketCap": 21697462300,
     "name": "First Citizens BancShares, Inc.",
     "symbol": "FCNCA",
     "time": "tbd"
@@ -471,13 +471,13 @@
     "eps": "$1.47",
     "fq": "Dec/2026",
     "lastYearEps": "$1.77",
-    "marketCap": 12774689800,
+    "marketCap": 13017825300,
     "name": "Booz Allen Hamilton Holding Corporation",
     "symbol": "BAH",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-11T11:41:37+00:00",
+ "updatedAt": "2026-12-12T04:31:02+00:00",
  "week": "2027-01-18"
 }

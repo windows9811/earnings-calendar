@@ -1,12 +1,22 @@
 {
  "days": {
-  "2027-01-11": [],
+  "2027-01-11": [
+   {
+    "eps": "$1.33",
+    "fq": "Nov/2026",
+    "lastYearEps": "$1.28",
+    "marketCap": 3032460030,
+    "name": "WD-40 Company",
+    "symbol": "WDFC",
+    "time": "amc"
+   }
+  ],
   "2027-01-12": [
    {
     "eps": "$2.36",
     "fq": "Dec/2026",
     "lastYearEps": "$2.08",
-    "marketCap": 95840936000,
+    "marketCap": 94104855000,
     "name": "The Bank Of New York Mellon Corporation",
     "symbol": "BNY",
     "time": "tbd"
@@ -15,7 +25,7 @@
     "eps": "$1.42",
     "fq": "Dec/2026",
     "lastYearEps": "$1.55",
-    "marketCap": 54040924000,
+    "marketCap": 52738257000,
     "name": "Delta Air Lines, Inc.",
     "symbol": "DAL",
     "time": "tbd"
@@ -24,7 +34,7 @@
     "eps": "($3.92)",
     "fq": "Nov/2026",
     "lastYearEps": "$0.13",
-    "marketCap": 7830637600,
+    "marketCap": 7298154500,
     "name": "BitMine Immersion Technologies, Inc.",
     "symbol": "BMNR",
     "time": "tbd"
@@ -32,19 +42,10 @@
   ],
   "2027-01-13": [
    {
-    "eps": "$1.86",
-    "fq": "Dec/2026",
-    "lastYearEps": "$1.76",
-    "marketCap": 238256865000,
-    "name": "Wells Fargo & Company",
-    "symbol": "WFC",
-    "time": "tbd"
-   },
-   {
     "eps": "$0.20",
     "fq": "Dec/2026",
     "lastYearEps": "$0.21",
-    "marketCap": 54395789000,
+    "marketCap": 52813808000,
     "name": "Infosys Limited",
     "symbol": "INFY",
     "time": "tbd"
@@ -53,7 +54,7 @@
     "eps": "$0.65",
     "fq": "Dec/2026",
     "lastYearEps": "$0.60",
-    "marketCap": 5404472800,
+    "marketCap": 5297138700,
     "name": "Home BancShares, Inc.",
     "symbol": "HOMB",
     "time": "tbd"
@@ -62,7 +63,7 @@
     "eps": "$0.82",
     "fq": "Dec/2026",
     "lastYearEps": "$0.71",
-    "marketCap": 3874828290,
+    "marketCap": 3787525120,
     "name": "United Community Banks, Inc.",
     "symbol": "UCB",
     "time": "tbd"
@@ -71,7 +72,7 @@
     "eps": "$1.38",
     "fq": "Nov/2026",
     "lastYearEps": "$1.28",
-    "marketCap": 2574646780,
+    "marketCap": 2464296960,
     "name": "H. B. Fuller Company",
     "symbol": "FUL",
     "time": "tbd"
@@ -82,16 +83,25 @@
     "eps": "$5.91",
     "fq": "Dec/2026",
     "lastYearEps": "$5.23",
-    "marketCap": 830382540000,
+    "marketCap": 805127720000,
     "name": "J P Morgan Chase & Co",
     "symbol": "JPM",
+    "time": "bmo"
+   },
+   {
+    "eps": "$1.86",
+    "fq": "Dec/2026",
+    "lastYearEps": "$1.76",
+    "marketCap": 230572130000,
+    "name": "Wells Fargo & Company",
+    "symbol": "WFC",
     "time": "bmo"
    },
    {
     "eps": "$2.39",
     "fq": "Dec/2026",
     "lastYearEps": "$1.81",
-    "marketCap": 186292765000,
+    "marketCap": 180400243000,
     "name": "Citigroup Inc.",
     "symbol": "C",
     "time": "bmo"
@@ -100,25 +110,16 @@
     "eps": "$5.64",
     "fq": "Nov/2026",
     "lastYearEps": "$3.68",
-    "marketCap": 18781220900,
+    "marketCap": 18049660900,
     "name": "TD SYNNEX Corporation",
     "symbol": "SNX",
-    "time": "tbd"
-   },
-   {
-    "eps": "$1.33",
-    "fq": "Nov/2026",
-    "lastYearEps": "$1.28",
-    "marketCap": 3067682050,
-    "name": "WD-40 Company",
-    "symbol": "WDFC",
     "time": "tbd"
    },
    {
     "eps": "$0.05",
     "fq": "Nov/2026",
     "lastYearEps": "$0.08",
-    "marketCap": 2418830850,
+    "marketCap": 2305311740,
     "name": "Neogen Corporation",
     "symbol": "NEOG",
     "time": "tbd"
@@ -129,7 +130,7 @@
     "eps": "$1.12",
     "fq": "Dec/2026",
     "lastYearEps": "$0.98",
-    "marketCap": 320445710000,
+    "marketCap": 312717476000,
     "name": "Bank of America Corporation",
     "symbol": "BAC",
     "time": "bmo"
@@ -138,7 +139,7 @@
     "eps": "$0.41",
     "fq": "Dec/2026",
     "lastYearEps": "$0.43",
-    "marketCap": 145569956000,
+    "marketCap": 142337343000,
     "name": "HDFC Bank Limited",
     "symbol": "HDB",
     "time": "tbd"
@@ -147,7 +148,7 @@
     "eps": "$0.43",
     "fq": "Dec/2026",
     "lastYearEps": "$0.35",
-    "marketCap": 134287909000,
+    "marketCap": 132569481000,
     "name": "ICICI Bank Limited",
     "symbol": "IBN",
     "time": "tbd"
@@ -156,7 +157,7 @@
     "eps": "$1.43",
     "fq": "Dec/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 86278021000,
+    "marketCap": 83239518000,
     "name": "U.S. Bancorp",
     "symbol": "USB",
     "time": "bmo"
@@ -165,7 +166,7 @@
     "eps": "$5.09",
     "fq": "Dec/2026",
     "lastYearEps": "$4.88",
-    "marketCap": 82509988000,
+    "marketCap": 79653183000,
     "name": "PNC Financial Services Group, Inc. (The)",
     "symbol": "PNC",
     "time": "bmo"
@@ -174,7 +175,7 @@
     "eps": "$3.64",
     "fq": "Dec/2026",
     "lastYearEps": "$2.97",
-    "marketCap": 43157021000,
+    "marketCap": 42329903000,
     "name": "State Street Corporation",
     "symbol": "STT",
     "time": "tbd"
@@ -183,7 +184,7 @@
     "eps": "$5",
     "fq": "Dec/2026",
     "lastYearEps": "$4.72",
-    "marketCap": 28762906600,
+    "marketCap": 27971147800,
     "name": "M&T Bank Corporation",
     "symbol": "MTB",
     "time": "tbd"
@@ -192,7 +193,7 @@
     "eps": "$0.04",
     "fq": "Dec/2026",
     "lastYearEps": "$0.03",
-    "marketCap": 22382022700,
+    "marketCap": 21490702300,
     "name": "Wipro Limited",
     "symbol": "WIT",
     "time": "tbd"
@@ -201,7 +202,7 @@
     "eps": "$0.70",
     "fq": "Dec/2026",
     "lastYearEps": "$0.57",
-    "marketCap": 21883283500,
+    "marketCap": 21221183500,
     "name": "Regions Financial Corporation",
     "symbol": "RF",
     "time": "tbd"
@@ -210,13 +211,13 @@
     "eps": "$2.57",
     "fq": "Dec/2026",
     "lastYearEps": "$2.48",
-    "marketCap": 6900374000,
+    "marketCap": 6791615500,
     "name": "BOK Financial Corporation",
     "symbol": "BOKF",
     "time": "tbd"
    }
   ]
  },
- "updatedAt": "2026-12-11T11:40:48+00:00",
+ "updatedAt": "2026-12-12T04:30:16+00:00",
  "week": "2027-01-11"
 }

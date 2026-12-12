@@ -1314,7 +1314,7 @@
   "website": "https://www.baxter.com"
  },
  "BB": {
-  "lastTime": "bmo",
+  "lastTime": "amc",
   "lastTimeDate": "2026-12-17"
  },
  "BBAR": {
@@ -4233,7 +4233,7 @@
   "checkedAt": "2026-10-09T08:12:50+00:00",
   "label": "Fastenal",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-14",
+  "lastTimeDate": "2027-01-19",
   "logo": "FAST.svg",
   "logoSource": "wikidata",
   "website": "https://www.fastenal.com"
@@ -6852,6 +6852,10 @@
   "logo": "LVS.png",
   "logoSource": "wikipedia",
   "website": "https://www.sands.com"
+ },
+ "LW": {
+  "lastTime": "bmo",
+  "lastTimeDate": "2027-01-07"
  },
  "LYB": {
   "checkedAt": "2026-10-09T08:17:29+00:00",
@@ -10453,6 +10457,8 @@
  "STZ": {
   "checkedAt": "2026-10-09T08:12:45+00:00",
   "label": "Constellation Brands",
+  "lastTime": "amc",
+  "lastTimeDate": "2027-01-06",
   "logo": "STZ.png",
   "logoSource": "wikipedia",
   "website": "https://www.cbrands.com"
@@ -11965,7 +11971,7 @@
  },
  "WDFC": {
   "lastTime": "amc",
-  "lastTimeDate": "2026-10-21"
+  "lastTimeDate": "2027-01-11"
  },
  "WEC": {
   "checkedAt": "2026-10-09T08:16:29+00:00",
@@ -12013,7 +12019,7 @@
   "checkedAt": "2026-10-09T08:12:48+00:00",
   "label": "Wells Fargo",
   "lastTime": "bmo",
-  "lastTimeDate": "2026-10-13",
+  "lastTimeDate": "2027-01-14",
   "logo": "WFC.svg",
   "logoSource": "wikidata",
   "website": "https://www.wellsfargo.com"
