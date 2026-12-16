@@ -24,7 +24,7 @@
    {
     "eps": "",
     "fq": "Sep/2026",
-    "lastYearEps": "N/A",
+    "lastYearEps": "",
     "marketCap": 181143077000,
     "name": "BHP Group Limited",
     "symbol": "BHP",
@@ -33,7 +33,7 @@
    {
     "eps": "$1.62",
     "fq": "Oct/2026",
-    "lastYearEps": "$1.33",
+    "lastYearEps": "",
     "marketCap": 51010056000,
     "name": "Heico Corporation",
     "symbol": "HEI",
@@ -42,7 +42,7 @@
    {
     "eps": "",
     "fq": "Oct/2026",
-    "lastYearEps": "$1.33",
+    "lastYearEps": "",
     "marketCap": 51010056000,
     "name": "Heico Corporation",
     "symbol": "HEI.A",
@@ -51,7 +51,7 @@
    {
     "eps": "$3.46",
     "fq": "Oct/2026",
-    "lastYearEps": "$3.03",
+    "lastYearEps": "",
     "marketCap": 18075557900,
     "name": "Nordson Corporation",
     "symbol": "NDSN",
@@ -60,7 +60,7 @@
    {
     "eps": "$0.70",
     "fq": "Nov/2026",
-    "lastYearEps": "$0.65",
+    "lastYearEps": "",
     "marketCap": 2720121090,
     "name": "Worthington Enterprises, Inc.",
     "symbol": "WOR",
@@ -218,6 +218,6 @@
    }
   ]
  },
- "updatedAt": "2026-12-16T05:09:08+00:00",
+ "updatedAt": "2026-12-16T09:51:50+00:00",
  "week": "2026-12-14"
 }
