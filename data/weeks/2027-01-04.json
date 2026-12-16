@@ -6,7 +6,7 @@
     "eps": "$1.26",
     "fq": "Nov/2026",
     "lastYearEps": "$1.20",
-    "marketCap": 13181882400,
+    "marketCap": 12799281200,
     "name": "RPM International Inc.",
     "symbol": "RPM",
     "time": "bmo"
@@ -15,7 +15,7 @@
     "eps": "$1.39",
     "fq": "Nov/2026",
     "lastYearEps": "$1.18",
-    "marketCap": 4293143550,
+    "marketCap": 4172963070,
     "name": "AAR Corp.",
     "symbol": "AIR",
     "time": "tbd"
@@ -24,7 +24,7 @@
     "eps": "$0.88",
     "fq": "Nov/2026",
     "lastYearEps": "$0.36",
-    "marketCap": 2150678530,
+    "marketCap": 2140979710,
     "name": "Penguin Solutions, Inc.",
     "symbol": "PENG",
     "time": "tbd"
@@ -35,7 +35,7 @@
     "eps": "$2.74",
     "fq": "Nov/2026",
     "lastYearEps": "$3.06",
-    "marketCap": 23687788500,
+    "marketCap": 23814686700,
     "name": "Constellation Brands Inc",
     "symbol": "STZ",
     "time": "amc"
@@ -44,7 +44,7 @@
     "eps": "$0.79",
     "fq": "Nov/2026",
     "lastYearEps": "$0.96",
-    "marketCap": 8945632300,
+    "marketCap": 9067357200,
     "name": "Jefferies Financial Group Inc.",
     "symbol": "JEF",
     "time": "tbd"
@@ -53,7 +53,7 @@
     "eps": "$0.34",
     "fq": "Nov/2026",
     "lastYearEps": "$0.45",
-    "marketCap": 6406862300,
+    "marketCap": 6268413400,
     "name": "ConAgra Brands, Inc.",
     "symbol": "CAG",
     "time": "bmo"
@@ -62,7 +62,7 @@
     "eps": "$1.28",
     "fq": "Nov/2026",
     "lastYearEps": "$0.99",
-    "marketCap": 6334504400,
+    "marketCap": 6219504100,
     "name": "MSC Industrial Direct Company, Inc.",
     "symbol": "MSM",
     "time": "bmo"
@@ -71,7 +71,7 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$1.29",
-    "marketCap": 5624298000,
+    "marketCap": 5259963400,
     "name": "PriceSmart, Inc.",
     "symbol": "PSMT",
     "time": "amc"
@@ -80,7 +80,7 @@
     "eps": "$0.61",
     "fq": "Nov/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 5608150500,
+    "marketCap": 4977703900,
     "name": "Albertsons Companies, Inc.",
     "symbol": "ACI",
     "time": "tbd"
@@ -89,25 +89,25 @@
     "eps": "$1.82",
     "fq": "Nov/2026",
     "lastYearEps": "$1.52",
-    "marketCap": 3700550140,
+    "marketCap": 3605993980,
     "name": "AZZ Inc.",
     "symbol": "AZZ",
-    "time": "tbd"
+    "time": "amc"
    },
    {
     "eps": "$2.28",
     "fq": "Nov/2026",
     "lastYearEps": "$1.98",
-    "marketCap": 3430315520,
+    "marketCap": 3396672770,
     "name": "Unifirst Corporation",
     "symbol": "UNF",
     "time": "tbd"
    },
    {
-    "eps": "($0.44)",
+    "eps": "($0.47)",
     "fq": "Nov/2026",
     "lastYearEps": "($0.11)",
-    "marketCap": 3126683140,
+    "marketCap": 3135754750,
     "name": "Applied Digital Corporation",
     "symbol": "APLD",
     "time": "tbd"
@@ -116,7 +116,7 @@
     "eps": "",
     "fq": "Nov/2026",
     "lastYearEps": "$2.13",
-    "marketCap": 3095979520,
+    "marketCap": 3112328190,
     "name": "Cal-Maine Foods, Inc.",
     "symbol": "CALM",
     "time": "bmo"
@@ -125,7 +125,7 @@
     "eps": "",
     "fq": "Sep/2026",
     "lastYearEps": "N/A",
-    "marketCap": 2189329410,
+    "marketCap": 2204206080,
     "name": "Regencell Bioscience Holdings Limited",
     "symbol": "RGC",
     "time": "tbd"
@@ -136,7 +136,7 @@
     "eps": "$4.75",
     "fq": "Nov/2026",
     "lastYearEps": "$4.39",
-    "marketCap": 9195512800,
+    "marketCap": 8902232100,
     "name": "Acuity Inc.",
     "symbol": "AYI",
     "time": "bmo"
@@ -145,7 +145,7 @@
     "eps": "$0.87",
     "fq": "Nov/2026",
     "lastYearEps": "$0.69",
-    "marketCap": 6962046000,
+    "marketCap": 6872488400,
     "name": "Lamb Weston Holdings, Inc.",
     "symbol": "LW",
     "time": "bmo"
@@ -154,7 +154,7 @@
     "eps": "$1.65",
     "fq": "Nov/2026",
     "lastYearEps": "$1.84",
-    "marketCap": 5935157200,
+    "marketCap": 5945049100,
     "name": "Commercial Metals Company",
     "symbol": "CMC",
     "time": "bmo"
@@ -162,6 +162,6 @@
   ],
   "2027-01-08": []
  },
- "updatedAt": "2026-12-16T09:52:27+00:00",
+ "updatedAt": "2026-12-16T20:24:04+00:00",
  "week": "2027-01-04"
 }

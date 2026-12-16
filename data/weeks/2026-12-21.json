@@ -13,10 +13,19 @@
   ],
   "2026-12-22": [
    {
+    "eps": "",
+    "fq": "Sep/2026",
+    "lastYearEps": "N/A",
+    "marketCap": 180945273000,
+    "name": "BHP Group Limited",
+    "symbol": "BHP",
+    "time": "tbd"
+   },
+   {
     "eps": "$1.29",
     "fq": "Nov/2026",
     "lastYearEps": "$1.26",
-    "marketCap": 38901547000,
+    "marketCap": 37869203000,
     "name": "Paychex, Inc.",
     "symbol": "PAYX",
     "time": "bmo"
@@ -25,7 +34,7 @@
     "eps": "$1.19",
     "fq": "Nov/2026",
     "lastYearEps": "$1.92",
-    "marketCap": 2533198340,
+    "marketCap": 2483980540,
     "name": "KB Home",
     "symbol": "KBH",
     "time": "amc"
@@ -35,6 +44,6 @@
   "2026-12-24": [],
   "2026-12-25": []
  },
- "updatedAt": "2026-12-16T09:52:04+00:00",
+ "updatedAt": "2026-12-16T20:23:35+00:00",
  "week": "2026-12-21"
 }
